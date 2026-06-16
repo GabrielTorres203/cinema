@@ -1,0 +1,24 @@
+.hoje{
+    color: darkred;
+}
+
+.A {
+    color: darkblue;
+}
+
+h2 a {
+    text-decoration: none;
+    color: seagreen;
+}
+
+p a {
+    text-decoration: none;
+}
+
+p   {
+    font-size: 20px;
+}
+
+body {
+    font-family: arial;
+}
